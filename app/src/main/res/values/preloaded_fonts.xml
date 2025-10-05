@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/cormorant_garamond_bold</item>
+        <item>@font/montserrat_alternates</item>
+        <item>@font/montserrat_alternates_bold</item>
+        <item>@font/montserrat_alternates_light</item>
+        <item>@font/montserrat_thin</item>
+        <item>@font/playfair_display</item>
+        <item>@font/poppins_semibold</item>
+        <item>@font/raleway</item>
+        <item>@font/raleway_light</item>
+    </array>
+</resources>
